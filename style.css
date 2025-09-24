@@ -1,0 +1,116 @@
+ /* --rich-black: #01161eff;
+    --midnight-green: #124559ff;
+    --air-force-blue: #598392ff;
+    --ash-gray: #aec3b0ff;
+    --beige: #eff6e0ff;*/
+ * {
+   margin: 0px;
+ }
+
+ body {
+   background-color: #598392ff;
+   margin: 0px;
+ }
+
+ .container {
+   display: grid;
+   grid-template-columns: 1fr 6fr 1fr;
+   background-color: #124559ff;
+   color: white;
+   align-items: center;
+   height: 100px;
+   position: sticky;
+   top: 0px;
+
+ }
+
+ #list {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-evenly;
+   gap: 30px;
+   align-items: center;
+
+ }
+
+ #list p {
+   padding: 7px 10px;
+   border-radius: 25px;
+   text-align: center;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+
+ #list p:hover {
+   background-color: #598392ff;
+   padding: 7px 10px;
+   border-radius: 25px;
+   text-align: center;
+   box-shadow: 1px 1px 2px white;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   transform: scale(0.90);
+   transition: ease-in-out;
+
+ }
+
+ #logo {
+   width: 90px;
+   border-radius: 50px;
+   margin-left: 30px;
+   margin-top: 6px;
+ }
+
+ #logout {
+   text-align: center;
+ }
+
+ #content {
+   width: 100%;
+   height: 50%;
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+   justify-content: space-around;
+   gap: 20px;
+ }
+
+ #selector {
+   margin: 10px;
+ }
+
+ #selection,
+ #submit {
+   border-radius: 10px;
+   padding: 6px;
+ }
+
+ #search-bar {
+   margin: 15px;
+ }
+
+ #wiki-frame {
+   width: 100%;
+   height: 500px;
+   border: none;
+   margin-top: 10px;
+ }
+
+ .mini-container {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   justify-content: space-around;
+   margin: 30px;
+   align-items: center;
+
+ }
+
+ #selector1 {
+   text-align: right;
+   margin-right: 20px;
+
+ }
+
+ #search-input,
+ #search-btn {
+
+   border-radius: 10px;
+   padding: 6px;
+ }

@@ -1,0 +1,67 @@
+[
+  {
+    "category": "Wild Animals",
+    "items": [
+      {
+        "title": "Tiger",
+        "description": "Tigers are powerful big cats known for their orange coat with black stripes. They are apex predators found in Asia.",
+        "image": "https://th.bing.com/th/id/R.dc41970fab514335e0f698249507628e?rik=bYQqjczOWaj4eg&riu=http%3a%2f%2fres.freestockphotos.biz%2fpictures%2f9%2f9319-close-up-of-a-tiger-growling-pv.jpg&ehk=3M1LD5TDKm6KKKNAENncXnCit7G1FkpMpNduYykh3vY%3d&risl=&pid=ImgRaw&r=0",
+        "link": "wild/tiger.html"
+      },
+      {
+        "title": "Elephant",
+        "description": "Elephants are the largest land animals. They are highly intelligent and live in herds.",
+        "image": "https://tse2.mm.bing.net/th/id/OIP.4O403zYuP6_ahb3YUfkACgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "wild/elephant.html"
+      },
+      {
+        "title": "Lion",
+        "description": "Lions are known as the 'king of the jungle' and live in groups called prides.",
+        "image": "https://static.vecteezy.com/system/resources/thumbnails/041/177/628/small_2x/ai-generated-moment-when-a-lion-roars-loudly-free-photo.jpg",
+        "link": "wild/lion.html"
+      },
+      {
+        "title": "Leopard",
+        "description": "Leopards are agile and stealthy big cats known for their spotted coats and tree-climbing skills.",
+        "image": "https://img.freepik.com/premium-photo/leopard-is-walking-through-leaves-is-looking-camera_334364-708.jpg",
+        "link": "wild/leopard.html"
+      },
+      {
+        "title": "Zebra",
+        "description": "Zebras are African equines known for their black and white striped coats.",
+        "image": "https://thumbs.dreamstime.com/b/zebra-kruger-park-south-africa-40789025.jpg",
+        "link": "wild/zebra.html"
+      },
+      {
+        "title": "Giraffe",
+        "description": "Giraffes are the tallest animals on Earth, with long necks used to reach leaves high in trees.",
+        "image": "https://cdn.pixabay.com/photo/2019/07/02/10/25/giraffe-4312090_640.jpg",
+        "link": "wild/giraffe.html"
+      },
+      {
+        "title": "Bear",
+        "description": "Bears are large mammals found in forests and mountains. They can be omnivorous.",
+        "image": "https://tse2.mm.bing.net/th/id/OIP.JEsQY01u2WUJcxag3QO30gHaFj?w=1600&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "wild/bear.html"
+      },
+      {
+        "title": "Rhinoceros",
+        "description": "Rhinos are heavy herbivores known for their large horn and thick skin.",
+        "image": "https://tse3.mm.bing.net/th/id/OIP.Nw5e-hpHWZg1duqRQPzqTAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "wild/rhino.html"
+      },
+      {
+        "title": "Crocodile",
+        "description": "Crocodiles are large reptiles living in rivers and swamps, known for their powerful jaws.",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.hILbpb1KtJB1qboouMksCgHaFB?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "wild/crocodile.html"
+      },
+      {
+        "title": "Wolf",
+        "description": "Wolves are social carnivores that live and hunt in packs. They are ancestors of domestic dogs.",
+        "image": "https://th.bing.com/th/id/R.f08530f4e76b72bfd24377a7dfbcfe68?rik=IonMn01Pyi4jWQ&riu=http%3a%2f%2f1.bp.blogspot.com%2f_nD_YgZuOadA%2fTS3a-bpeVAI%2fAAAAAAAABSM%2fBJQmU_e3DpU%2fs1600%2fsnarling-gray-wolf-1600-1200-1129.jpg&ehk=hMExwb6iPdF2X55331sG%2bcxoUOhI6eKSUlFqvTEVh28%3d&risl=&pid=ImgRaw&r=0",
+        "link": "wild/wolf.html"
+      }
+    ]
+  }
+]

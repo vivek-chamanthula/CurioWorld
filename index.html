@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/d4c2aa09f4.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="action.js"></script>
+
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="container">
+            <div><img src="/images/CurioWorld.png" id="logo" title="Click to return to homepage"></div>
+            <nav>
+                <div id="list">
+                    <p class="nav-item" data-key="wild">Wild Animals</p>
+                    <p class="nav-item" data-key="universe">Universe & Space</p>
+                    <p class="nav-item" data-key="wonders">World Wonders</p>
+                    <p class="nav-item" data-key="technology">Technology Zone</p>
+                </div>
+            </nav>
+            <div id="logout" title="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+            </div>
+        </div>
+
+
+        <div class="sub-container">
+            <div class="mini-container">
+                <div id="selector">
+                    <select id="selection">
+                        <option value="none">select content...</option>
+                        <option value="wild">Wild Animals</option>
+                        <option value="universe">Universe & Space</option>
+                        <option value="wonders">World Wonders </option>
+                        <option value="technology">Technology Zone</option>
+                    </select>
+                    <button id="submit">SUBMIT</button>
+                </div>
+                <div id="selector1">
+                    <input type="text" id="search-input" placeholder="Search Wikipedia..." size="40">
+                    <button id="search-btn">Search</button>
+                </div>
+
+
+            </div>
+        </div>
+        <div id="content"></div>
+    </div>
+    <div class="sub-container1">
+        <iframe id="content1" width="100%" height="500px"></iframe>
+    </div>
+
+</html>

@@ -1,0 +1,124 @@
+<html>
+
+<head>
+    <title>
+        forgot
+    </title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/d4c2aa09f4.js" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function () {
+            $("#sub1").on('click', function () {
+                let pass1 = $("#password").val();
+                let pass2 = $("#re-password").val();
+
+                if (pass1 === '' || pass2 === '') {
+                    alert("Please fill in both password fields.");
+                }
+                else if (pass1.length < 4) {
+                    alert("Password must be at least 4 characters long");
+                }
+                else if (pass1 !== pass2) {
+                    alert("Passwords do not match. Please try again.");
+                }
+                else {
+                    alert("password changed sucessfully")
+                    window.location.href = "login.html";
+                }
+            });
+            $("#sub2").on('click', function () {
+                alert("Password change has been cancelled")
+                window.location.href = "login.html"
+            });
+            let tooltips = $("[title]").tooltip({
+                position: {
+                    my: "left top",
+                    at: "right+5 top-5",
+                    collision: "none"
+                }
+            });
+        });
+    </script>
+    <style>
+        body {
+            background-color: #aec3b0ff;
+        }
+
+        h3 {
+            text-align: center;
+            font-size: 35px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 900px;
+            letter-spacing: 3PX;
+
+        }
+
+        #password,
+        #re-password {
+            margin: 13px 80px;
+            width: 300px;
+            height: 40px;
+            border: transparent;
+            padding: 0px 10px;
+            font-size: 16px;
+            background: transparent;
+            color: white;
+            outline: none;
+            border-bottom: 2px solid #eff6e0ff;
+        }
+
+        #password::placeholder {
+            color: white;
+        }
+
+        #re-password::placeholder {
+            color: white;
+        }
+
+
+        i {
+            position: relative;
+            right: 100px;
+        }
+
+        #sub1,
+        #sub2 {
+            margin: 20px 70px;
+            width: 100px;
+            background-color: rgba(75, 197, 210, 0.837);
+            padding: 8px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .container {
+            margin: 200px 500px;
+            background-color: #598392ff;
+            border-radius: 50px;
+            padding-bottom: 20px;
+        }
+
+        img {
+            margin-left: 190px;
+            margin-top: 40px;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="https://static.vecteezy.com/system/resources/previews/007/536/069/original/password-reset-icon-for-apps-vector.jpg"
+            width="100px">
+        <h3>RESET PASSWORD</h3>
+        <form>
+            <input type="password" placeholder="NEW PASSWORD" title="Enter your new password" id="password"
+                pattern="[A-Z 0-9][a-z A-Z 0-9]{3, }"><br>
+            <input type="password" placeholder="CONFORM NEW PASSWORD" title="Re-Enter your new password"
+                id="re-password" pattern="[A-Z 0-9][a-z A-Z 0-9]{3, }"><br>
+            <button type="button" id="sub1">CONTINUE</button><button type="button" id="sub2">CANCLE</button>
+
+    </div>
+</body>
+
+</html>

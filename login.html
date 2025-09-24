@@ -1,0 +1,153 @@
+<html>
+
+<head>
+    <title>
+        login
+    </title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://kit.fontawesome.com/d4c2aa09f4.js" crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function () {
+            $("#sub").on('click', function () {
+                let email = $("#email").val().trim();
+                let password = $("#password").val().trim();
+                let emailpattern = /^[a-zA-Z0-9._+_&]+@[a-zA-Z]+\.[a-zA-Z]{2,3}$/;
+                let passwordpattern = /^[A-Za-z0-9!@#$%^&*]{4,}$/;
+                if (email === '') {
+                    alert("Please enter a email");
+                }
+                else if (password === '') {
+                    alert("Please enter a password");
+                }
+                else if (!emailpattern.test(email)) {
+                    alert("Please enter a valid email.");
+                }
+                else if (!passwordpattern.test(password)) {
+                    alert("Password must be at least 4 characters and can include letters, numbers, or special characters.");
+                }
+                else {
+                    alert("Login successful! Redirecting to the main page...");
+                    $(".container").fadeOut(2000, function () {
+                        window.location.href = "index.html";
+                    });
+
+                }
+            });
+            $('#checkbox').click(function () {
+                if ($(this).is(':checked')) {
+                    $('#password').attr('type', 'text');
+                } else {
+                    $('#password').attr('type', 'password');
+                }
+            });
+
+            let tooltips = $("[title]").tooltip({
+                position: {
+                    my: "left top",
+                    at: "right+5 top-5",
+                    collision: "none"
+                }
+            });
+        });
+
+
+
+    </script>
+    <style>
+        body {
+            background-color: #aec3b0ff;
+        }
+
+        h3 {
+            text-align: center;
+            padding: 20px;
+            font-size: 35px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 900px;
+            letter-spacing: 3PX;
+        }
+
+        #email,
+        #password {
+            margin: 13px 80px;
+            width: 300px;
+            height: 40px;
+            border: transparent;
+            padding: 0px 10px;
+            font-size: 16px;
+            background: transparent;
+            color: white;
+            outline: none;
+            border-bottom: 2px solid #eff6e0ff;
+        }
+
+        #email::placeholder {
+            color: white;
+        }
+
+        #password::placeholder {
+            color: white;
+        }
+
+        #password::-ms-reveal {
+            display: none;
+        }
+
+        span {
+            margin: 10px 70px;
+        }
+
+        i {
+            position: relative;
+            right: 100px;
+        }
+
+        #forgot,
+        #signup {
+            text-decoration: none;
+            color: white;
+        }
+
+        p {
+            margin: 0px 100px;
+        }
+
+        #sub {
+            margin: 20px 180px;
+            width: 100px;
+            background-color: rgba(75, 197, 210, 0.837);
+            padding: 8px;
+            border-radius: 10px;
+            color: white;
+        }
+
+        .container {
+            margin: 200px 500px;
+            background-color: #598392ff;
+            border-radius: 50px;
+            padding-bottom: 20px;
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <div class="container">
+        <h3>LOGIN</h3>
+        <input type="email" placeholder="Email" title=" Enter you email id" id="email"
+            pattern="[a-z A-Z 0-9 !$%&*][a-z A-Z]{3, }[@][a-z A-Z]{5,8}[.][A-Z a-z]{2,3}"><i
+            class="fa-solid fa-envelope"></i><BR>
+        <input type="password" placeholder="Password" title="enter your password" id="password"
+            pattern="[A-Z 0-9][a-z A-Z 0-9]{3, }"><i class="fa-solid fa-lock"></i><br>
+
+        <span><input type="checkbox" id="checkbox">REMEMBER Me</span>
+        <a href="forgot.html" id="forgot">FORGOT PASSWORD?</a><br>
+
+        <button type="button" id="sub">LOGIN</button>
+        <P> DON'T HAVE AN ACCOUNT? <a href="sign.html" id="signup">SIGN UP</a></P>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+[
+  {
+    "category": "Technology Zone",
+    "items": [
+      {
+        "title": "Artificial Intelligence (AI)",
+        "description": "AI enables machines to think and learn like humans, powering technologies like chatbots and self-driving cars.",
+        "image": "https://tse3.mm.bing.net/th/id/OIP.4OEXlgSo030JWa8WUpS_UAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "technology/ai.html"
+      },
+      {
+        "title": "Robotics",
+        "description": "Robots are programmable machines that can perform tasks with precision, from surgery to space missions.",
+        "image": "https://www.mytechmag.com/wp-content/uploads/2021/04/the-fascinating-world-of-robotics.jpg",
+        "link": "technology/robotics.html"
+      },
+      {
+        "title": "Blockchain",
+        "description": "A secure and transparent technology used for digital currencies like Bitcoin and decentralized applications.",
+        "image": "https://cdn.corporatefinanceinstitute.com/assets/AdobeStock_280230556-scaled.jpeg",
+        "link": "technology/blockchain.html"
+      },
+      {
+        "title": "Internet of Things (IoT)",
+        "description": "IoT connects physical devices like lights and sensors to the internet for smart automation.",
+        "image": "https://static.vecteezy.com/system/resources/previews/009/288/681/non_2x/iot-internet-of-things-logo-in-the-shape-of-sphere-with-hexagon-pattern-in-wireframe-hand-everything-connectivity-device-concept-network-and-business-with-internet-illustration-vector.jpg",
+        "link": "technology/iot.html"
+      },
+      {
+        "title": "Cybersecurity",
+        "description": "Cybersecurity protects systems and networks from digital attacks, ensuring data safety and privacy.",
+        "image": "https://wallpaperaccess.com/full/2407073.jpg",
+        "link": "technology/cybersecurity.html"
+      },
+      {
+        "title": "Virtual Reality (VR)",
+        "description": "VR creates immersive digital environments for gaming, training, and simulations.",
+        "image": "https://static.vecteezy.com/system/resources/previews/026/806/189/non_2x/a-of-a-person-experiencing-a-virtual-reality-vr-simulation-generative-ai-photo.jpg",
+        "link": "technology/vr.html"
+      },
+      {
+        "title": "5G Technology",
+        "description": "5G offers faster internet speed, low latency, and supports smart city and industrial automation.",
+        "image": "https://techblogs.42gears.com/wp-content/uploads/2023/10/5G_Technology.jpg",
+        "link": "technology/5g.html"
+      },
+      {
+        "title": "Quantum Computing",
+        "description": "Quantum computers perform complex calculations using quantum bits, faster than traditional computers.",
+        "image": "https://static.wixstatic.com/media/44686f_e6c9a3ddfe1848fab864906a1d829dc6~mv2.jpg/v1/fill/w_1000,h_1000,al_c,q_85,usm_0.66_1.00_0.01/44686f_e6c9a3ddfe1848fab864906a1d829dc6~mv2.jpg",
+        "link": "technology/quantum-computing.html"
+      },
+      {
+        "title": "Drones",
+        "description": "Drones are unmanned flying machines used for delivery, photography, agriculture, and defense.",
+        "image": "https://wallpapercave.com/wp/wp1896544.jpg",
+        "link": "technology/drones.html"
+      },
+      {
+        "title": "Cloud Computing",
+        "description": "Cloud computing provides on-demand access to storage and computing power over the internet.",
+        "image": "https://tse3.mm.bing.net/th/id/OIP.Ei3CFRm-kgSGhApYxCr-MQHaEP?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "technology/cloud-computing.html"
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "category": "Universe & Space",
+    "items": [
+      {
+        "title": "Sun",
+        "description": "The Sun is the star at the center of our solar system, providing light and heat to all the planets.",
+        "image": "https://cdn4.vectorstock.com/i/1000x1000/71/38/sun-planet-bright-realistic-sun-with-rays-glow-vector-21517138.jpg",
+        "link": "universe/sun.html"
+      },
+      {
+        "title": "Moon",
+        "description": "Earth's only natural satellite, the Moon affects tides and has phases based on sunlight reflection.",
+        "image": "https://tse4.mm.bing.net/th/id/OIP.AFwz4bOt1xEpEEDF45X9SwHaHa?w=626&h=626&rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "universe/moon.html"
+      },
+      {
+        "title": "Earth",
+        "description": "The third planet from the Sun and the only known planet to support life.",
+        "image": "https://tse3.mm.bing.net/th/id/OIP.89CRXb9H9inaOmi5emXn1AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "universe/earth.html"
+      },
+      {
+        "title": "Mars",
+        "description": "Known as the Red Planet, Mars has a dusty landscape and is a target for future human missions.",
+        "image": "https://live.staticflickr.com/8192/8145809230_23a9143199_b.jpg",
+        "link": "universe/mars.html"
+      },
+      {
+        "title": "Jupiter",
+        "description": "The largest planet in our solar system, Jupiter is a gas giant with a Great Red Spot storm.",
+        "image": "https://thumbs.dreamstime.com/b/jupiter-planet-isolated-transparent-background-cutout-high-resolution-image-largest-our-solar-system-displaying-its-283892995.jpg?w=768",
+        "link": "universe/jupiter.html"
+      },
+      {
+        "title": "Saturn",
+        "description": "Famous for its stunning ring system, Saturn is a giant planet made mostly of gas.",
+        "image": "https://cdn.mos.cms.futurecdn.net/AyZTNcA2FpmBupDgLTiq7R.jpg",
+        "link": "universe/saturn.html"
+      },
+      {
+        "title": "Black Hole",
+        "description": "A region in space where gravity is so strong that not even light can escape from it.",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.nSMExl2yNDvnWpL7pS0DVAHaHa?w=1280&h=1280&rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "universe/blackhole.html"
+      },
+      {
+        "title": "Galaxy",
+        "description": "A massive system of stars, gas, and dust held together by gravity. Our galaxy is the Milky Way.",
+        "image": "https://i.pinimg.com/originals/78/23/ec/7823ec3334a668d37322879d919aede7.jpg",
+        "link": "universe/galaxy.html"
+      },
+      {
+        "title": "Nebula",
+        "description": "A large cloud of dust and gas in space, often the birthplace of stars.",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.CkHMnH09Pw9eypMNMjSNCAHaG5?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "universe/nebula.html"
+      },
+      {
+        "title": "Comet",
+        "description": "A small icy object that orbits the sun, forming a glowing tail when close to it.",
+        "image": "https://media.istockphoto.com/photos/comet-moving-in-the-evening-sky-picture-id155740657?k=6&m=155740657&s=612x612&w=0&h=fbaybhwUm7TGa92HY33Ump7-ZAZRYeno6ktt15dVWIs=",
+        "link": "universe/comet.html"
+      }
+    ]
+  }
+]

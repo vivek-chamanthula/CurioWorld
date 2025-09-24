@@ -1,0 +1,67 @@
+[
+  {
+    "category": "World Wonders",
+    "items": [
+      {
+        "title": "Great Wall of China",
+        "description": "An ancient series of walls and fortifications stretching over 13,000 miles in China.",
+        "image": "https://cdn.britannica.com/89/179589-138-3EE27C94/Overview-Great-Wall-of-China.jpg",
+        "link": "wonders/great-wall-of-china.html"
+      },
+      {
+        "title": "Taj Mahal",
+        "description": "A white marble mausoleum in India, built by Emperor Shah Jahan in memory of his wife.",
+        "image": "https://tse3.mm.bing.net/th/id/OIP.BEYtLwgRgTAPHNRopLmSRwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "wonders/taj-mahal.html"
+      },
+      {
+        "title": "Machu Picchu",
+        "description": "An ancient Incan city set high in the Andes Mountains of Peru.",
+        "image": "https://www.qantas.com/content/dam/travelinsider/images/explore/south-america/peru/what-to-know-machu-picchu-inca-trail-trek-best-time-altitude/machu-picchu.jpg",
+        "link": "wonders/machu-picchu.html"
+      },
+      {
+        "title": "Christ the Redeemer",
+        "description": "A massive statue of Jesus Christ overlooking Rio de Janeiro in Brazil.",
+        "image": "https://fthmb.tqn.com/I6wZC3bVDYtPmFex6fyX39H1ixo=/Christ_the_Redeemer-140514153-56a02f845f9b58eba4af490a.jpg",
+        "link": "wonders/christ-the-redeemer.html"
+      },
+      {
+        "title": "Colosseum",
+        "description": "An iconic Roman amphitheater in Italy that hosted gladiator fights in ancient times.",
+        "image": "https://th.bing.com/th/id/R.8530fb60c109a1b4a9edb8151692cbee?rik=Bl50elVZk5W9fw&riu=http%3a%2f%2ftraveldigg.com%2fwp-content%2fuploads%2f2016%2f05%2fColosseum-Photography.jpg&ehk=ur%2f0Y%2b9nXJUjyQaxWD6Zl555nZ7hdmVIT5h95013QY8%3d&risl=&pid=ImgRaw&r=0",
+        "link": "wonders/colosseum.html"
+      },
+      {
+        "title": "Petra",
+        "description": "An archaeological city in Jordan, famous for its rock-cut architecture and water conduit system.",
+        "image": "https://www.fodors.com/wp-content/uploads/2018/08/Hero-Petra-101-dreamstime_xl_45315552.jpg",
+        "link": "wonders/petra.html"
+      },
+      {
+        "title": "Chichen Itza",
+        "description": "A large Mayan archaeological site in Mexico known for the El Castillo pyramid.",
+        "image": "https://www.mexikoo.com/wp-content/uploads/2019/04/AdobeStock_197925419-1-min.jpeg",
+        "link": "wonders/chichen-itza.html"
+      },
+      {
+        "title": "Statue of Liberty",
+        "description": "A symbol of freedom in the United States, gifted by France in 1886.",
+        "image": "https://th.bing.com/th/id/R.f3022fcb33901a615e36defdf3728810?rik=ygtJMuE9lwUEkA&riu=http%3a%2f%2fwww.getsready.com%2fwp-content%2fuploads%2f2016%2f03%2fStatue-of-liberty-evacuation.jpg&ehk=QZ7RJ8UyAcv0UqGIsZVNCLHhmRR28Dsv%2fPMx91cn%2bnY%3d&risl=&pid=ImgRaw&r=0",
+        "link": "wonders/statue-of-liberty.html"
+      },
+      {
+        "title": "Eiffel Tower",
+        "description": "An iron lattice tower in Paris and one of the most recognizable structures in the world.",
+        "image": "https://th.bing.com/th/id/R.5b511f7439a770a871eb2e87f55764a4?rik=3paArV8N1ohApA&riu=http%3a%2f%2fs1.picswalls.com%2fwallpapers%2f2016%2f06%2f06%2feiffel-tower-wallpaper-hd_09475383_307.jpg&ehk=pxCdOUlCr07EoeSbVlZuvmje6B1MTn75H389ElnXgBM%3d&risl=&pid=ImgRaw&r=0",
+        "link": "wonders/eiffel-tower.html"
+      },
+      {
+        "title": "Pyramids of Giza",
+        "description": "Ancient pyramid structures in Egypt, built as tombs for the Pharaohs.",
+        "image": "https://tse1.mm.bing.net/th/id/OIP.-4sYzcw2wE_7TiYnT6CQuwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "link": "wonders/pyramids-of-giza.html"
+      }
+    ]
+  }
+]

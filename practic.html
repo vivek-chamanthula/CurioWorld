@@ -1,0 +1,96 @@
+<!--<!DOCTYPE html>
+<html>
+  <head>
+    <title>JSON Example</title>
+
+    <!-- ✅ Include jQuery Library 
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+      $(document).ready(function () {
+        $("#wild").click(function () {
+          $.getJSON("wild.json", function (data) {
+            let items = data[0].items;
+            $("#output").empty(); // Clear old content
+
+            $.each(items, function (index, animal) {
+              let card = `
+                <div class="card" style="border:1px solid #ccc; padding:10px; margin:10px; border-radius:8px; width:250px;">
+                    <img src="${animal.image}" alt="${animal.title}" style="width:100%; height:150px; object-fit:cover; border-radius:5px;">
+                    <h3>${animal.title}</h3>
+                    <p>${animal.description}</p>
+                    <a href="${animal.link}" target="_blank">Learn More</a>
+                </div>
+              `;
+              $("#output").append(card);
+            });
+          });
+        });
+      });
+    </script>
+  </head>
+
+  <body>
+    <button id="wild">Show Wild Animals</button> <!-- ✅ Trigger button -
+    <div id="output" style="display: flex; flex-wrap: wrap;"></div> <!-- ✅ Where content will show -
+  </body>
+</html>-->
+<html>
+
+<head>
+  <title> fetching data </title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $("#sub").on('click', function () {
+        $.getJSON("wild.json", function (animal) {
+          $("#sub").empty();
+          let animals = animal[0].items;
+          animals.forEach(function (animal) {
+            let card = `<div>${animal.title}<br>${animal.description}<br>${animal.link}<br><img src="${animal.image}"</div>`;
+            $("#key").append(card);
+          });
+        });
+      });
+
+      $("#answer").on('click', function () {
+        $.getJSON("universe.json", function (tools) {
+          $("#sub").empty();
+          let important = tools[0].items;
+          important.forEach((tools) => {
+            let moto = `<div>${tools.title}<br>${tools.description}<br><img src="${tools.image}"<br>${tools.link}<br></div>`;
+            $("#answer").append(moto);
+          });
+        });
+      });
+      $("#wild").on('click', function () {
+        $.getJSON("wild.json", function (data) {
+          $("#content").empty();
+
+          // ✅ Fix here
+          let animals = data.items;
+
+          animals.forEach(item => {
+            let wild_animal = `
+                <div style="margin: 10px; border: 1px solid #ccc; padding: 10px;">
+                    <img src="${item.image}" width="200px"><br>
+                    <strong>${item.title}</strong><br>
+                    <p>${item.description}</p><br>
+                    <a href="${item.link}" target="_blank">${item.link}</a>
+                </div>`;
+            $("#content").append(wild_animal);
+          });
+        });
+      });
+    });
+
+  </script>
+</head>
+
+<body>
+  <div id="key"></div>
+  <button id="wild">load data</button>
+  <button id="content">fetching data </button>
+</body>
+
+</html>

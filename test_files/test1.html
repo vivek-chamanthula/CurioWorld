@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <button id="wild">Load Wild Animals</button>
+<iframe id="content" width="100%" height="600px"></iframe>
+
+  <script>
+    let content = `
+  <html>
+    <head><style>body{font-family:sans-serif;}</style></head>
+    <body>
+      <h2 style="color:green;">Wild Animals</h2>
+      <p>This is sample content loaded into an iframe.</p>
+    </body>
+  </html>`;
+
+let iframe = $("#myIframe")[0]; // get DOM element from jQuery object
+let doc = iframe.contentWindow || iframe.contentDocument;
+
+if (doc.document) doc = doc.document;
+
+doc.open();
+doc.write(content);
+doc.close();
+  </script>
+</body>
+</html>
